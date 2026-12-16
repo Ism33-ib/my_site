@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مدارس الهدى والنور الخاصة</title>
+<meta name="description" content="مدارس الهدى والنور الخاصة بالخرطوم: تعليم احترافي لبناء جيل مثالي، من الصف الأول إلى السادس.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = { theme: { extend: {
+  fontFamily: { cairo: ['Cairo','sans-serif'] },
+  colors: { ink:'#17191c', graphite:'#2b2e33', steel:'#5d6269', silver:'#c4c8ce', mist:'#eceef0', paper:'#f6f7f8' }
+}}}
+</script>
+<style>
+  html { scroll-behavior: smooth; scroll-padding-top: 120px; }
+  body { font-family: 'Cairo', sans-serif; background:#f6f7f8; color:#17191c; }
+  .metal { background: linear-gradient(180deg,#ffffff 0%,#c4c8ce 60%,#8e939a 100%); -webkit-background-clip:text; background-clip:text; color:transparent; }
+  .btn { display:inline-flex; align-items:center; justify-content:center; gap:.5rem; padding:.75rem 1.5rem; border-radius:.75rem; font-weight:700; transition:.2s; }
+  .btn-light { background:linear-gradient(180deg,#fff,#d5d8dd); color:#17191c; }
+  .btn-light:hover { filter:brightness(.94); }
+  .btn-dark { background:#17191c; color:#fff; }
+  .btn-dark:hover { background:#2b2e33; }
+  .btn-ghost { border:1.5px solid #c4c8ce; color:#fff; }
+  .btn-ghost:hover { background:rgba(255,255,255,.1); }
+  a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible { outline:3px solid #8e939a; outline-offset:2px; }
+  .ico { width:1.75rem; height:1.75rem; fill:none; stroke:currentColor; stroke-width:1.6; stroke-linecap:round; stroke-linejoin:round; }
+  .grid-bg { background-image: linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px), linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px); background-size:36px 36px; }
+  .hero-in { animation: rise .8s ease both; }
+  @keyframes rise { from { opacity:0; transform:translateY(18px);} to { opacity:1; transform:none; } }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior:auto; } .hero-in { animation:none; } }
+</style>
+</head>
+<body>
+
+<!-- Icon sprite -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.2 8-8 9-4.8-1-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></symbol>
+  <symbol id="i-laptop" viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="11" rx="1.5"/><path d="M2 19h20"/></symbol>
+  <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="9" r="5"/><path d="M8.5 13.5L7 21l5-3 5 3-1.5-7.5"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.500 0 18M12 3c-3 3.500-3 14.500 0 18"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9.500h8M8 12.500h5"/></symbol>
+  <symbol id="i-palette" viewBox="0 0 24 24"><path d="M12 3a9 9 0 100 18c1.500 0 2-1 1.500-2s0-2.500 1.500-2.500H18a3 3 0 003-3C21 7 17 3 12 3z"/><circle cx="8" cy="11" r="1"/><circle cx="12" cy="7.500" r="1"/><circle cx="16" cy="10" r="1"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.500"/><path d="M2.500 20c.5-4 3-6 6.500-6s6 2 6.500 6"/><path d="M16 4.500a3.500 3.500 0 010 7M18 14c2 .8 3.300 2.800 3.500 6"/></symbol>
+  <symbol id="i-board" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="1.500"/><path d="M8 20l4-4 4 4M7 9h6M7 12h4"/></symbol>
+  <symbol id="i-trophy" viewBox="0 0 24 24"><path d="M7 4h10v5a5 5 0 01-10 0z"/><path d="M7 6H4v2a3 3 0 003 3M17 6h3v2a3 3 0 01-3 3M12 14v4M8 21h8M9 18h6"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M3 5.500C6 4 9.500 4 12 6c2.500-2 6-2 9-.5V19c-3-1.500-6.500-1.500-9 .5-2.500-2-6-2-9-.5z"/><path d="M12 6v13.500"/></symbol>
+  <symbol id="i-cap" viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11.500V16c0 1.500 3 3 6 3s6-1.500 6-3v-4.500M22 9v6"/></symbol>
+  <symbol id="i-pencil" viewBox="0 0 24 24"><path d="M4 20l1-4L16 5l3 3L8 19z"/><path d="M14 7l3 3"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3l2.700 5.500 6 .9-4.400 4.200 1 6L12 16.800 6.700 19.600l1-6L3.300 9.400l6-.9z"/></symbol>
+  <symbol id="i-flask" viewBox="0 0 24 24"><path d="M9 3h6M10 3v6l-5.500 9.500A1.500 1.500 0 005.800 21h12.400a1.500 1.500 0 001.300-2.500L14 9V3"/><path d="M7.500 15h9"/></symbol>
+  <symbol id="i-run" viewBox="0 0 24 24"><circle cx="14" cy="4.500" r="2"/><path d="M9 21l3-6-3-3 2-4 4 2 3 2M5 12l3-2"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.500 1.500a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6 7-11a7 7 0 10-14 0c0 5 7 11 7 11z"/><circle cx="12" cy="10" r="2.500"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+</svg>
+
+<!-- Top bar + header -->
+<header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-mist">
+  <div class="bg-ink text-silver text-sm">
+    <div class="max-w-6xl mx-auto px-4 py-2 flex items-center justify-between gap-3">
+      <a href="#contact" class="btn btn-light !py-1 !px-4 text-sm">سجّل الآن</a>
+      <a href="tel:0903625511" class="flex items-center gap-2 hover:text-white" dir="ltr"><span>0903625511</span><svg class="ico !w-4 !h-4"><use href="#i-phone"/></svg></a>
+    </div>
+  </div>
+  <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+    <a href="#home" class="flex items-center gap-3">
+      <img src="logo.png" alt="شعار مدارس الهدى والنور الخاصة" class="h-12 w-12 object-contain">
+      <span class="leading-tight">
+        <span class="block font-black text-lg">مدارس الهدى والنور الخاصة</span>
+        <span class="block text-xs text-steel">تعليم احترافي لبناء جيل مثالي</span>
+      </span>
+    </a>
+    <nav class="hidden md:flex items-center gap-6 font-semibold text-graphite" aria-label="القائمة الرئيسية">
+      <a class="hover:text-ink border-b-2 border-transparent hover:border-ink pb-1" href="#home">الرئيسية</a>
+      <a class="hover:text-ink border-b-2 border-transparent hover:border-ink pb-1" href="#stages">المراحل الدراسية</a>
+      <a class="hover:text-ink border-b-2 border-transparent hover:border-ink pb-1" href="#why">لماذا مدرستنا</a>
+      <a class="hover:text-ink border-b-2 border-transparent hover:border-ink pb-1" href="#stats">أرقامنا</a>
+      <a class="hover:text-ink border-b-2 border-transparent hover:border-ink pb-1" href="#news">الأنشطة والأخبار</a>
+      <a class="hover:text-ink border-b-2 border-transparent hover:border-ink pb-1" href="#contact">التسجيل والتواصل</a>
+    </nav>
+    <button id="menuBtn" class="md:hidden p-2 rounded-lg border border-silver" aria-label="فتح القائمة" aria-expanded="false" aria-controls="mobileNav">
+      <svg class="ico"><use href="#i-menu"/></svg>
+    </button>
+  </div>
+  <nav id="mobileNav" class="hidden md:hidden border-t border-mist bg-white px-4 py-3 flex-col gap-1 font-semibold" aria-label="قائمة الجوال">
+    <a class="block py-2" href="#home">الرئيسية</a>
+    <a class="block py-2" href="#stages">المراحل الدراسية</a>
+    <a class="block py-2" href="#why">لماذا مدرستنا</a>
+    <a class="block py-2" href="#stats">أرقامنا</a>
+    <a class="block py-2" href="#news">الأنشطة والأخبار</a>
+    <a class="block py-2" href="#contact">التسجيل والتواصل</a>
+  </nav>
+</header>
+
+<main>
+<!-- Hero -->
+<section id="home" class="relative bg-ink text-white overflow-hidden grid-bg">
+  <div class="max-w-6xl mx-auto px-4 py-16 md:py-24 grid md:grid-cols-2 gap-12 items-center">
+    <div class="hero-in">
+      <p class="inline-block text-sm border border-steel rounded-full px-4 py-1 text-silver mb-6">القبول والتسجيل مفتوح للعام الدراسي الجديد</p>
+      <h1 class="text-4xl md:text-6xl font-black leading-[1.3]">
+        <span class="metal">تعليم احترافي</span><br>لبناء جيل مثالي
+      </h1>
+      <p class="mt-6 text-silver text-lg max-w-md leading-8">في مدارس الهدى والنور نجمع بين العلم والقيم لنُعدّ طلابنا من الصف الأول إلى السادس بثقة وتميّز.</p>
+      <div class="mt-8 flex flex-wrap gap-3">
+        <a href="#contact" class="btn btn-light">التسجيل والقبول</a>
+        <a href="#stages" class="btn btn-ghost">استكشف المراحل</a>
+      </div>
+      <ul class="mt-10 flex flex-wrap gap-x-8 gap-y-3 text-silver text-sm border-t border-graphite pt-6">
+        <li class="flex items-center gap-2"><svg class="ico !w-5 !h-5"><use href="#i-users"/></svg> كادر تعليمي متميز</li>
+        <li class="flex items-center gap-2"><svg class="ico !w-5 !h-5"><use href="#i-book"/></svg> مناهج حديثة ومنظّمة</li>
+        <li class="flex items-center gap-2"><svg class="ico !w-5 !h-5"><use href="#i-shield"/></svg> بيئة آمنة</li>
+      </ul>
+    </div>
+    <div class="relative flex justify-center hero-in" style="animation-delay:.15s">
+      <div class="absolute inset-0 m-auto w-72 h-72 md:w-96 md:h-96 rounded-full bg-gradient-to-b from-steel/40 to-transparent blur-2xl"></div>
+      <div class="relative w-72 h-72 md:w-96 md:h-96 rounded-[2.5rem] bg-gradient-to-br from-mist to-silver shadow-2xl flex items-center justify-center rotate-3">
+        <div class="-rotate-3 text-center p-8">
+          <img src="logo.png" alt="شعار المدرسة" class="w-44 md:w-56 mx-auto object-contain">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Stages -->
+<section id="stages" class="py-20">
+  <div class="max-w-6xl mx-auto px-4">
+    <h2 class="text-3xl font-black text-center">المراحل الدراسية</h2>
+    <p class="text-steel text-center mt-2">من الصف الأول إلى السادس: رحلة تعليمية متدرجة</p>
+    <div class="mt-12 grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      <article class="bg-white rounded-2xl overflow-hidden shadow-sm border border-mist">
+        <div class="h-28 bg-ink text-white flex items-center justify-center"><svg class="ico !w-12 !h-12"><use href="#i-pencil"/></svg></div>
+        <div class="p-5"><h3 class="font-bold text-lg">الصف الأول</h3><p class="text-steel text-sm mt-2 leading-7">تأسيس القراءة والكتابة والحساب بأسلوب ممتع يناسب عمر الطفل.</p></div>
+      </article>
+      <article class="bg-white rounded-2xl overflow-hidden shadow-sm border border-mist">
+        <div class="h-28 bg-graphite text-white flex items-center justify-center"><svg class="ico !w-12 !h-12"><use href="#i-book"/></svg></div>
+        <div class="p-5"><h3 class="font-bold text-lg">الصفان الثاني والثالث</h3><p class="text-steel text-sm mt-2 leading-7">تعزيز المهارات الأساسية وبناء عادة القراءة والفهم.</p></div>
+      </article>
+      <article class="bg-white rounded-2xl overflow-hidden shadow-sm border border-mist">
+        <div class="h-28 bg-steel text-white flex items-center justify-center"><svg class="ico !w-12 !h-12"><use href="#i-flask"/></svg></div>
+        <div class="p-5"><h3 class="font-bold text-lg">الصفان الرابع والخامس</h3><p class="text-steel text-sm mt-2 leading-7">تنمية التفكير والاستقلالية، وتعميق مهارات العلوم واللغات.</p></div>
+      </article>
+      <article class="bg-white rounded-2xl overflow-hidden shadow-sm border border-mist">
+        <div class="h-28 bg-silver text-ink flex items-center justify-center"><svg class="ico !w-12 !h-12"><use href="#i-cap"/></svg></div>
+        <div class="p-5"><h3 class="font-bold text-lg">الصف السادس</h3><p class="text-steel text-sm mt-2 leading-7">إعداد الطالب للمرحلة التالية بثقة وتفوّق دراسي.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- Why -->
+<section id="why" class="py-20 bg-white border-y border-mist">
+  <div class="max-w-6xl mx-auto px-4">
+    <h2 class="text-3xl font-black text-center">لماذا مدرستنا؟</h2>
+    <p class="text-steel text-center mt-2">ست مزايا تجعلنا خياراً موثوقاً لأولياء الأمور</p>
+    <div class="mt-12 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div class="p-6 rounded-2xl bg-paper border border-mist"><span class="w-12 h-12 rounded-xl bg-ink text-white flex items-center justify-center"><svg class="ico"><use href="#i-shield"/></svg></span><h3 class="font-bold text-lg mt-4">بيئة آمنة ورعاية متكاملة</h3><p class="text-steel text-sm mt-2 leading-7">متابعة يومية لسلامة الطلاب ورعايتهم النفسية والتربوية.</p></div>
+      <div class="p-6 rounded-2xl bg-paper border border-mist"><span class="w-12 h-12 rounded-xl bg-ink text-white flex items-center justify-center"><svg class="ico"><use href="#i-award"/></svg></span><h3 class="font-bold text-lg mt-4">كادر تعليمي متميز</h3><p class="text-steel text-sm mt-2 leading-7">معلمون ومعلمات ذوو خبرة وكفاءة عالية في التدريس.</p></div>
+      <div class="p-6 rounded-2xl bg-paper border border-mist"><span class="w-12 h-12 rounded-xl bg-ink text-white flex items-center justify-center"><svg class="ico"><use href="#i-laptop"/></svg></span><h3 class="font-bold text-lg mt-4">تعليم تقني متكامل</h3><p class="text-steel text-sm mt-2 leading-7">دمج وسائل التعليم الحديثة لتعلّم تفاعلي أوضح.</p></div>
+      <div class="p-6 rounded-2xl bg-paper border border-mist"><span class="w-12 h-12 rounded-xl bg-ink text-white flex items-center justify-center"><svg class="ico"><use href="#i-chat"/></svg></span><h3 class="font-bold text-lg mt-4">شراكة وتواصل مستمر</h3><p class="text-steel text-sm mt-2 leading-7">تواصل دائم مع أولياء الأمور حول مستوى أبنائهم.</p></div>
+      <div class="p-6 rounded-2xl bg-paper border border-mist"><span class="w-12 h-12 rounded-xl bg-ink text-white flex items-center justify-center"><svg class="ico"><use href="#i-palette"/></svg></span><h3 class="font-bold text-lg mt-4">أنشطة إبداعية ورياضية</h3><p class="text-steel text-sm mt-2 leading-7">برامج فنية ورياضية تصقل المواهب وتبني الشخصية.</p></div>
+      <div class="p-6 rounded-2xl bg-paper border border-mist"><span class="w-12 h-12 rounded-xl bg-ink text-white flex items-center justify-center"><svg class="ico"><use href="#i-globe"/></svg></span><h3 class="font-bold text-lg mt-4">مناهج منظّمة وقيم راسخة</h3><p class="text-steel text-sm mt-2 leading-7">منهج متوازن يجمع المعرفة بالقيم والأخلاق.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- Stats -->
+<section id="stats" class="bg-graphite text-white py-16 grid-bg">
+  <div class="max-w-6xl mx-auto px-4 grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+    <div><svg class="ico !w-9 !h-9 mx-auto text-silver"><use href="#i-users"/></svg><p class="text-4xl font-black mt-3 metal" data-count="100" data-suffix="+">100+</p><p class="text-silver mt-1">طالب وطالبة</p></div>
+    <div><svg class="ico !w-9 !h-9 mx-auto text-silver"><use href="#i-board"/></svg><p class="text-4xl font-black mt-3 metal" data-count="15" data-suffix="">15</p><p class="text-silver mt-1">معلم ومعلمة</p></div>
+    <div><svg class="ico !w-9 !h-9 mx-auto text-silver"><use href="#i-cap"/></svg><p class="text-4xl font-black mt-3 metal" data-count="90" data-suffix="%">90%</p><p class="text-silver mt-1">نسبة النجاح</p></div>
+    <div><svg class="ico !w-9 !h-9 mx-auto text-silver"><use href="#i-book"/></svg><p class="text-4xl font-black mt-3 metal" data-count="6" data-suffix="">6</p><p class="text-silver mt-1">صفوف دراسية</p></div>
+  </div>
+</section>
+
+<!-- News -->
+<section id="news" class="py-20">
+  <div class="max-w-6xl mx-auto px-4">
+    <h2 class="text-3xl font-black text-center">أخبار وأنشطة المدرسة</h2>
+    <p class="text-steel text-center mt-2">تابعوا آخر فعاليات وإنجازات مجتمعنا المدرسي</p>
+    <div class="mt-12 grid md:grid-cols-3 gap-6">
+      <article class="bg-white rounded-2xl overflow-hidden border border-mist shadow-sm">
+        <div class="h-40 bg-gradient-to-br from-ink to-steel text-white flex items-center justify-center"><svg class="ico !w-14 !h-14"><use href="#i-trophy"/></svg></div>
+        <div class="p-5"><span class="text-xs font-bold bg-mist rounded-full px-3 py-1">إنجازات</span><h3 class="font-bold text-lg mt-3 leading-8">تكريم الطلاب المتفوقين في نهاية الفصل</h3><p class="text-steel text-sm mt-2">ديسمبر ٢٠٢٦</p></div>
+      </article>
+      <article class="bg-white rounded-2xl overflow-hidden border border-mist shadow-sm">
+        <div class="h-40 bg-gradient-to-br from-graphite to-silver text-white flex items-center justify-center"><svg class="ico !w-14 !h-14"><use href="#i-run"/></svg></div>
+        <div class="p-5"><span class="text-xs font-bold bg-mist rounded-full px-3 py-1">أنشطة رياضية</span><h3 class="font-bold text-lg mt-3 leading-8">انطلاق اليوم الرياضي بمشاركة جميع الصفوف</h3><p class="text-steel text-sm mt-2">ديسمبر ٢٠٢٦</p></div>
+      </article>
+      <article class="bg-white rounded-2xl overflow-hidden border border-mist shadow-sm">
+        <div class="h-40 bg-gradient-to-br from-steel to-ink text-white flex items-center justify-center"><svg class="ico !w-14 !h-14"><use href="#i-flask"/></svg></div>
+        <div class="p-5"><span class="text-xs font-bold bg-mist rounded-full px-3 py-1">فعاليات</span><h3 class="font-bold text-lg mt-3 leading-8">معرض العلوم السنوي ومشاريع الطلاب</h3><p class="text-steel text-sm mt-2">نوفمبر ٢٠٢٦</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- Contact / Registration -->
+<section id="contact" class="py-20 bg-white border-t border-mist">
+  <div class="max-w-4xl mx-auto px-4">
+    <h2 class="text-3xl font-black text-center">التسجيل والتواصل</h2>
+    <p class="text-steel text-center mt-2">املأ البيانات وسيصلنا طلبك مباشرة عبر واتساب</p>
+    <form id="regForm" class="mt-10 bg-paper border border-mist rounded-2xl p-6 md:p-8 grid md:grid-cols-2 gap-5">
+      <label class="block"><span class="font-semibold text-sm">اسم ولي الأمر</span>
+        <input id="parent" required class="mt-1 w-full rounded-xl border border-silver bg-white px-4 py-3" placeholder="الاسم الكامل"></label>
+      <label class="block"><span class="font-semibold text-sm">رقم الهاتف</span>
+        <input id="phone" required type="tel" dir="ltr" class="mt-1 w-full rounded-xl border border-silver bg-white px-4 py-3 text-right" placeholder="09xxxxxxxx"></label>
+      <label class="block"><span class="font-semibold text-sm">اسم الطالب</span>
+        <input id="student" required class="mt-1 w-full rounded-xl border border-silver bg-white px-4 py-3" placeholder="اسم الطالب"></label>
+      <label class="block"><span class="font-semibold text-sm">الصف المطلوب</span>
+        <select id="grade" class="mt-1 w-full rounded-xl border border-silver bg-white px-4 py-3">
+          <option>الصف الأول</option><option>الصف الثاني</option><option>الصف الثالث</option>
+          <option>الصف الرابع</option><option>الصف الخامس</option><option>الصف السادس</option>
+        </select></label>
+      <div class="md:col-span-2 flex flex-wrap gap-3 justify-between items-center">
+        <button type="submit" class="btn btn-dark">إرسال طلب التسجيل عبر واتساب</button>
+        <a href="tel:0903625511" class="btn border border-silver">اتصل بنا: 0903625511</a>
+      </div>
+    </form>
+  </div>
+</section>
+</main>
+
+<!-- Footer -->
+<footer class="bg-ink text-silver">
+  <div class="max-w-6xl mx-auto px-4 py-14 grid md:grid-cols-3 gap-10">
+    <div>
+      <div class="flex items-center gap-3">
+        <span class="bg-mist rounded-xl p-2"><img src="logo.png" alt="شعار المدرسة" class="h-12 w-12 object-contain"></span>
+        <span class="font-black text-white text-lg leading-tight">مدارس الهدى<br>والنور الخاصة</span>
+      </div>
+      <p class="mt-4 text-sm leading-7">تعليم احترافي لبناء جيل مثالي.</p>
+    </div>
+    <div>
+      <h3 class="text-white font-bold mb-4">روابط سريعة</h3>
+      <ul class="space-y-2 text-sm">
+        <li><a class="hover:text-white" href="#home">الرئيسية</a></li>
+        <li><a class="hover:text-white" href="#stages">المراحل الدراسية</a></li>
+        <li><a class="hover:text-white" href="#why">لماذا مدرستنا</a></li>
+        <li><a class="hover:text-white" href="#news">الأنشطة والأخبار</a></li>
+        <li><a class="hover:text-white" href="#contact">التسجيل والتواصل</a></li>
+      </ul>
+      <h3 class="text-white font-bold mt-6 mb-3">اتصل بنا</h3>
+      <p class="text-sm flex items-center gap-2" dir="ltr"><svg class="ico !w-4 !h-4"><use href="#i-phone"/></svg> 0903625511</p>
+      <p class="text-sm flex items-center gap-2 mt-2"><svg class="ico !w-4 !h-4"><use href="#i-pin"/></svg> الخرطوم، السودان</p>
+    </div>
+    <div>
+      <h3 class="text-white font-bold mb-4">موقعنا على الخريطة</h3>
+      <iframe title="خريطة الخرطوم" class="w-full h-44 rounded-xl border border-graphite" loading="lazy"
+        src="https://www.openstreetmap.org/export/embed.html?bbox=32.40%2C15.45%2C32.65%2C15.70&amp;layer=mapnik"></iframe>
+      <p class="text-xs mt-2">يمكنك استبدال الخريطة بموقع المدرسة الدقيق لاحقاً.</p>
+    </div>
+  </div>
+  <div class="border-t border-graphite text-center text-xs py-5">© ٢٠٢٦ مدارس الهدى والنور الخاصة. جميع الحقوق محفوظة.</div>
+</footer>
+
+<script>
+  // رقم الواتساب بصيغة دولية (السودان +249، بدون الصفر الأول)
+  const WHATSAPP = "249903625511";
+
+  // قائمة الجوال
+  const btn = document.getElementById('menuBtn'), nav = document.getElementById('mobileNav');
+  btn.addEventListener('click', () => {
+    const open = nav.classList.toggle('hidden');
+    nav.classList.toggle('flex', !open);
+    btn.setAttribute('aria-expanded', String(!open));
+  });
+  nav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+    nav.classList.add('hidden'); nav.classList.remove('flex'); btn.setAttribute('aria-expanded','false');
+  }));
+
+  // إرسال طلب التسجيل عبر واتساب
+  document.getElementById('regForm').addEventListener('submit', e => {
+    e.preventDefault();
+    const v = id => document.getElementById(id).value.trim();
+    const msg = `السلام عليكم، أرغب في تسجيل طالب في مدارس الهدى والنور الخاصة.\nولي الأمر: ${v('parent')}\nالهاتف: ${v('phone')}\nالطالب: ${v('student')}\nالصف: ${v('grade')}`;
+    window.open(`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(msg)}`, '_blank', 'noopener');
+  });
+
+  // عدّاد الأرقام عند الظهور
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (!reduce && 'IntersectionObserver' in window) {
+    const io = new IntersectionObserver(entries => entries.forEach(en => {
+      if (!en.isIntersecting) return;
+      const el = en.target, end = +el.dataset.count, suf = el.dataset.suffix || '';
+      const t0 = performance.now();
+      const tick = t => {
+        const p = Math.min((t - t0) / 1200, 1);
+        el.textContent = Math.round(end * p) + (p === 1 ? suf : '');
+        if (p < 1) requestAnimationFrame(tick);
+      };
+      requestAnimationFrame(tick);
+      io.unobserve(el);
+    }), { threshold: .5 });
+    document.querySelectorAll('[data-count]').forEach(el => io.observe(el));
+  }
+</script>
+</body>
+</html>
